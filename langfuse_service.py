@@ -1,4 +1,3 @@
-"""Minimal Langfuse integration used by the local LLM service."""
 from __future__ import annotations
 
 import contextlib
@@ -16,8 +15,6 @@ class _Span:
 
 
 class LangfuseService:
-    """Stub implementation that provides optional tracing hooks."""
-
     def __init__(self) -> None:
         self._enabled = bool(os.getenv("LANGFUSE_API_KEY"))
 
